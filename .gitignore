@@ -1,0 +1,22 @@
+#Reference material
+reference/
+
+#Tool config
+.claude/
+
+#Eclipse
+.project
+.classpath
+.settings/bin/
+.metadata/
+
+#Other IDEs
+.idea/
+.vscode/
+
+#Build output and installed packages
+target/
+node_modules/
+
+#Secrets
+.env
