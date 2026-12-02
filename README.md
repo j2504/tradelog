@@ -16,6 +16,7 @@ factor, and drawdown.
 - [] Import trades from broker CSV files
 - [] User accounts with JWT authentication
 - [] React dashboard
+- [] Store imported CSV files in S3 and host the frontend on S3 + CloudFront
 - [] Docker setup and CI pipeline
 - [] Deployment to AWS
 
